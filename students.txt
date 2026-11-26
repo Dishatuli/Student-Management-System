@@ -1,0 +1,5 @@
+Riya	106	BCA
+Aditi 	106	BCA
+Disha 	102	AIML
+Shivam	103	AIDS
+Sanvi	104	BBA
